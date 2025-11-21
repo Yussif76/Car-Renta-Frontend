@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarRent — Your Premium Car Rental Service</title>
+  <link rel="stylesheet" href="/shared/navbar.css" />
+  <link rel="stylesheet" href="/shared/components.css" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/home.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-background">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+        </div>
+
+        <div class="hero-inner">
+          <h1 class="hero-title">Your Journey Starts Here</h1>
+          <p class="hero-subtitle">
+            Discover a wide selection of premium cars for every adventure. Easy booking, transparent pricing, and exceptional service.
+          </p>
+          <div class="hero-actions">
+            <a href="/pages/cars/cars.html" class="btn btn-primary">Browse Cars</a>
+            <a href="/pages/reservations/reservations.html" class="btn btn-secondary">My Reservations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Cars Section -->
+    <section class="featured-section">
+      <div class="container">
+        <h2 class="section-heading">Available Cars</h2>
+        <p class="section-subtitle">Check out our latest additions</p>
+
+        <div id="featured-cars" class="cars-grid"></div>
+
+        <div class="section-footer">
+          <a href="/pages/cars/cars.html" class="btn btn-primary">View All Cars</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-heading">Why Choose CarRent?</h2>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🚗</div>
+            <h3 class="feature-title">Wide Selection</h3>
+            <p class="feature-text">Choose from our extensive fleet of quality vehicles to suit any occasion.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3 class="feature-title">Affordable Pricing</h3>
+            <p class="feature-text">Transparent pricing with no hidden fees. What you see is what you pay.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3 class="feature-title">Easy Booking</h3>
+            <p class="feature-text">Quick and simple booking process. Reserve your car in just a few clicks.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📞</div>
+            <h3 class="feature-title">24/7 Support</h3>
+            <p class="feature-text">Our dedicated support team is always available to help you.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3 class="feature-title">Safe & Secure</h3>
+            <p class="feature-text">All vehicles are insured and regularly maintained for your safety.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <h3 class="feature-title">Flexible Locations</h3>
+            <p class="feature-text">Pick up and drop off at multiple convenient locations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container">
+        <h2 class="cta-title">Ready to Rent?</h2>
+        <p class="cta-subtitle">Start your journey today with CarRent</p>
+        <a href="/pages/cars/cars.html" class="btn btn-primary btn-lg">Browse Our Fleet</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>About CarRent</h4>
+          <p>Your trusted partner for premium car rentals.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/pages/cars/cars.html">Browse Cars</a></li>
+            <li><a href="/pages/reservations/reservations.html">My Reservations</a></li>
+            <li><a href="/pages/notifications/notifications.html">Notifications</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Email: support@carrent.com</p>
+          <p>Phone: 1-800-CAR-RENT</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 CarRent. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/shared/api.js"></script>
+  <script src="/shared/auth.js"></script>
+  <script src="/shared/navbar.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
